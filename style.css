@@ -74,7 +74,7 @@ input {
 }
 
 .composer input:focus {
-  border-color: #e2b08a;
+  border-color: #e88235;
 }
 
 .composer button,
@@ -89,7 +89,7 @@ input {
   padding: 0 20px;
   border-radius: 14px;
   background: var(--accent);
-  color: #fffaf6;
+  color: #e21717;
   font-weight: 650;
 }
 
