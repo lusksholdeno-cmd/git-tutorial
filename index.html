@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>今日待办</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="header">
+      <p class="eyebrow">Today</p>
+      <h1>今日待办</h1>
+      <p class="date" id="today"></p>
+    </header>
+
+    <form class="composer" id="composer">
+      <input
+        id="task-input"
+        type="text"
+        maxlength="120"
+        placeholder="写下要做的事，回车添加"
+        autocomplete="off"
+        aria-label="新待办"
+      >
+      <button type="submit">添加</button>
+    </form>
+
+    <section class="board" aria-label="待办列表">
+      <div class="toolbar">
+        <p class="count" id="count">还没有待办</p>
+        <div class="filters" role="tablist" aria-label="筛选">
+          <button type="button" class="filter is-active" data-filter="all">全部</button>
+          <button type="button" class="filter" data-filter="active">未完成</button>
+          <button type="button" class="filter" data-filter="done">已完成</button>
+        </div>
+      </div>
+
+      <ul class="list" id="list"></ul>
+
+      <p class="empty" id="empty" hidden>这一栏是空的。</p>
+
+      <footer class="footer">
+        <button type="button" id="clear-done" hidden>清除已完成</button>
+      </footer>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
